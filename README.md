@@ -1,16 +1,35 @@
 # awpconnect
 
-Industrial Training Project
+Industrial Training Project built with Flutter.
+
+## Overview
+
+awpconnect is a Flutter application for an industrial training project. This repository contains the mobile app source code and the standard Flutter project files needed to run and build the app locally.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+### Prerequisites
 
-A few resources to get you started if this is your first Flutter project:
+- Flutter SDK installed
+- Android Studio or Visual Studio Code with Flutter tooling
+- A configured Android emulator or physical device
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### Run locally
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Install dependencies:
+
+   ```bash
+   flutter pub get
+   ```
+
+2. Start the app:
+
+   ```bash
+   flutter run
+   ```
+
+## Useful Flutter resources
+
+- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Flutter cookbook](https://docs.flutter.dev/cookbook)
+- [Flutter documentation](https://docs.flutter.dev/)
